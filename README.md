@@ -300,6 +300,7 @@ Catálogo de referência técnica contendo bibliotecas, utilitários, frameworks
 
 | Recurso | Descrição & Tags | Licença / Modelo | Caso de Uso | Observações |
 | :--- | :--- | :--- | :--- | :--- |
+| [FairValid](https://fairvalid.com/) | Verificação de emails individuais ou listas CSV por interface web, API e MCP. <br>`#email` `#api` `#deliverability` | `Freemium` | Verificar endereços antes de campanhas e manter as colunas originais do CSV | Conta necessária; 300 créditos gratuitos mensais compartilhados; uso pago além da franquia |
 | [Mail Tester](https://mail-tester.com/) | Analisador de pontuação de spam e conformidade de entregabilidade de emails. <br>`#email` `#spam` `#deliverability` | `Freemium` | Diagnóstico de DNS, SPF, DKIM, DMARC e SpamAssassin | Testes avulsos diários gratuitos |
 
 [Voltar ao Sumário](#sumario)
