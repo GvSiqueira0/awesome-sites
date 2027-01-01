@@ -143,6 +143,7 @@ Catálogo de referência técnica contendo bibliotecas, utilitários, frameworks
 | [QuickRef.ME](https://quickref.me/) | Cheatsheets modernos organizados em cartões com atalhos de sintaxe. <br>`#cheatsheet` `#design` `#referencia` | `Open Source` | Revisão ágil de comandos e regras | Interface visual limpa |
 | [Regex101](https://regex101.com/) | Depurador interativo e explicativo de expressões regulares em tempo real. <br>`#regex` `#depuracao` `#testes` | `Gratuito` | Criação e depuração de Regex (PCRE, JS, Python) | Inclui gerador de testes unitários |
 | [Zeal Docs](https://zealdocs.org/) | Cliente leitor de documentação offline para Linux e Windows. <br>`#documentacao` `#desktop` `#offline` | `Open Source (GPLv3)` | Programação sem conexão com a internet | Compatível com docsets do Dash |
+| [FreeKitHub](https://freekithub.com/pt/) | 80 ferramentas gratuitas no navegador sem upload de arquivos: [compressor de PDF](https://freekithub.com/pt/pdf/pdf-compressor/), [compressor de imagens](https://freekithub.com/pt/image/compressor/), [tradutor em lote JSON/SRT](https://freekithub.com/pt/text/batch-translator/), QR, diff e conversor JSON/CSV. <br>`#ferramentas` `#privacidade` `#pdf` `#i18n` | `Gratuito` | Utilitários diários locais para devs e criadores em 19 idiomas | Processamento 100% local no navegador + servidor MCP (`https://freekithub.com/mcp`) |
 
 [Voltar ao Sumário](#sumario)
 
